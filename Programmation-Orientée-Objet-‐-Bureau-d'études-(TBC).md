@@ -10,7 +10,6 @@ Lien de téléchargement : https://www.arduino.cc/en/software
 Lien à placer dans l'URL de gestionnaire de cartes supplémentaires : 
 
   - http://arduino.esp8266.com/stable/package_esp8266com_index.json
-
   - https://dl.espressif.com/dl/package_esp32_index.json
 
 Après mise a jour, choisir comme carte "NodeMCU 1.0"
